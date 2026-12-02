@@ -8,7 +8,7 @@ import { SITE_URL } from '@/lib/site'
 export const metadata = buildSeoMetadata({
   path: '/prix-application-mobile',
   title: 'Prix d’une application mobile : budget et devis',
-  description: 'Une application iPhone et Android démarre à 4 000 € chez Lodgic. Ce qui entre dans le devis, les coûts à prévoir après la publication et les questions pour chiffrer votre projet.',
+  description: 'Application iPhone et Android à partir de 4 000 € chez Lodgic. Découvrez ce que couvre le devis et les frais à prévoir après la publication.',
 })
 
 const questions = [
