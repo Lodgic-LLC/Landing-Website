@@ -180,7 +180,7 @@ export const PAGES_SERVICE: PageService[] = [
     name: 'Développeur d’applications mobiles iOS et Android à Toulouse',
     seoTitle: 'Développeur d’application mobile à Toulouse | iOS et Android',
     description:
-        'Création d’application mobile à Toulouse : je développe pour iOS et Android avec React Native, tests sur appareil et publication sur les stores.',
+      'Yann, développeur indépendant à Toulouse. Je crée votre application iOS et Android avec React Native, du cadrage à la publication sur les stores.',
     hero: {
       eyebrow: 'Application mobile',
       title: 'Développeur d’applications mobiles iOS et Android à Toulouse',
