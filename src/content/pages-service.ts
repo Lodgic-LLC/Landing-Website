@@ -177,13 +177,12 @@ export const PAGES_SERVICE: PageService[] = [
   },
   {
     slug: 'developpement-application-mobile-toulouse',
-    name: 'Développeur d’applications mobiles iOS et Android à Toulouse',
-    seoTitle: 'Développeur d’application mobile à Toulouse | iOS et Android',
+    name: 'Création d’applications mobiles à Toulouse',
     description:
-      'Yann, développeur indépendant à Toulouse. Je crée votre application iOS et Android avec React Native, du cadrage à la publication sur les stores.',
+      'Création d’applications iOS et Android sur mesure à Toulouse. Maquettes, développement React Native, tests sur téléphone et publication sur les stores.',
     hero: {
       eyebrow: 'Application mobile',
-      title: 'Développeur d’applications mobiles iOS et Android à Toulouse',
+      title: 'Création d’applications mobiles iOS et Android à Toulouse',
       highlight: 'Une application pour les deux plateformes, du cadrage à la publication.',
       description:
         'Je définis les parcours avec vous, développe l’application en **React Native**, la teste sur appareil et la publie sur **le Google Play Store et l’App Store**. Les comptes de publication restent à votre nom. Le périmètre et le prix sont écrits avant le code.',
@@ -276,12 +275,17 @@ export const PAGES_SERVICE: PageService[] = [
       ],
       crossLinks: [
         {
-          title: 'Prix d’une application mobile',
+          title: 'Prix et devis d’une application mobile',
           href: '/prix-application-mobile',
           description: 'Les questions qui déterminent le devis et les frais à prévoir après publication.',
         },
         {
-          title: 'Reprise d’une application mobile',
+          title: 'Cahier des charges d’une application mobile',
+          href: '/preparer-son-projet#cahier-des-charges-mobile',
+          description: 'Une trame à remplir pour définir les écrans, les appareils et les tests de la première version.',
+        },
+        {
+          title: 'Reprise et refonte d’application mobile',
           href: '/reprise-application-mobile',
           description: 'Pour examiner une application publiée, un prototype ou un projet inachevé.',
         },
@@ -322,6 +326,11 @@ export const PAGES_SERVICE: PageService[] = [
         question: 'À qui appartient l’application à la fin ?',
         answer:
         'À vous. Les comptes App Store, Google Play, hébergement et autres services nécessaires sont ouverts à votre nom. Vous conservez leurs accès, vos données et le code livré avec sa documentation. Le devis détaille la cession des droits sur les créations propres au projet et les licences des composants tiers.',
+      },
+      {
+        question: 'Comment se passe la maintenance après publication ?',
+        answer:
+          'Nous définissons ensemble le suivi dont votre application a besoin. Le devis distingue le développement initial des corrections après livraison, des mises à jour iOS et Android et des nouvelles fonctionnalités.',
       },
     ],
   },

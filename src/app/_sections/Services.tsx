@@ -22,7 +22,8 @@ export default function Services() {
         <details className="service-choice"><summary>Est-ce le bon format pour moi ?</summary><p>{besoinsServices[index].question}</p><p><strong>À cadrer ensemble :</strong> {besoinsServices[index].resultat}</p></details></MobileDisclosure>
         <Link href={service.href} aria-label={`Voir le service : ${service.title} — ${service.cta}`} className="text-link mt-4 text-base"><span className="service-link-desktop">{service.cta}</span><span className="service-link-mobile">Voir le service</span><LinkArrow /></Link>
       </article>
-      {service.href === '/developpement-application-mobile-toulouse' && <nav className="service-more" aria-label="À propos de votre application mobile">
+      {service.href === '/developpement-application-mobile-toulouse' && <nav className="service-more flex flex-wrap gap-x-4 gap-y-2" aria-label="À propos de votre application mobile">
+        <Link href="/prix-application-mobile" className="text-link text-base">Budget d’une application mobile <LinkArrow /></Link>
         <Link href="/reprise-application-mobile" className="text-link text-base">Reprendre une application existante <LinkArrow /></Link>
       </nav>}</Fragment>)}</div>
     </div>

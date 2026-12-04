@@ -1,6 +1,6 @@
 export const SITE_URL = 'https://www.lodgic-dev.com'
 export const SITE_NAME = 'Lodgic'
-export const HOME_TITLE = 'Développeur d’applications mobiles et web à Toulouse'
+export const HOME_TITLE = 'Développeur freelance d’applications mobiles à Toulouse'
 
 // Jeton fourni par Google Search Console avec la méthode « Balise HTML ».
 // Il reste côté serveur et n'est exposé que dans la balise meta de vérification.
