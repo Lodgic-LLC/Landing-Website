@@ -6,7 +6,7 @@ export const cadeauApplicationMobile = {
 }
 
 export const accueilPromesse = {
-  description: 'Un site pour recevoir des demandes, une application pour vos utilisateurs ou un outil pour simplifier le travail de votre équipe. Je vous aide à choisir les fonctions utiles, puis je les développe avec vous, du premier échange à la mise en ligne.',
+  description: 'Je conçois votre application iPhone et Android avec React Native. Nous définissons ensemble ce que vos utilisateurs doivent pouvoir faire dès la première version. Je développe ces parcours, les teste sur téléphone et vous accompagne jusqu’à la publication sur les stores.',
   reassurance: 'Un interlocuteur direct. Un périmètre et un prix validés avant le développement.',
 }
 export const besoinsServices = [

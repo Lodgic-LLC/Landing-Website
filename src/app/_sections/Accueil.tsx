@@ -1,4 +1,5 @@
 import LinkArrow from '@/components/LinkArrow'
+import { HOME_TITLE } from '@/lib/site'
 import Image from 'next/image'
 import Link from 'next/link'
 import { accueilPromesse } from '@/content/choix-projet'
@@ -7,12 +8,12 @@ export default function Hero() {
   return <section className="home-hero" aria-labelledby="hero-title">
     <div className="container-site hero-layout">
       <div className="hero-copy">
-        <p className="mb-5 text-base font-semibold text-[#246B66]">Yann, développeur indépendant à Toulouse</p>
-        <h1 id="hero-title" className="title-hero max-w-[18ch]">Développeur d’applications mobiles et web à Toulouse.</h1>
+        <p className="mb-5 text-base font-semibold text-[#246B66]">Yann · Développeur freelance</p>
+        <h1 id="hero-title" className="title-hero max-w-[18ch]">{HOME_TITLE}</h1>
         <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#59666E] md:text-xl">{accueilPromesse.description}</p>
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-5">
           <Link href="/contact" className="btn-primary">Parlons de votre projet <LinkArrow direction="up-right" /></Link>
-          <Link href="/realisations" className="text-link text-base">Voir mes réalisations</Link>
+          <Link href="/developpement-application-mobile-toulouse" className="text-link text-base">Créer une application iOS ou Android</Link>
         </div>
         <p className="hero-reassurance">{accueilPromesse.reassurance}</p>
       </div>
