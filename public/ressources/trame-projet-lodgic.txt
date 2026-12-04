@@ -33,6 +33,12 @@ Appareils utilisés (ordinateur, téléphone, tablette) :
 Rôles des utilisateurs et accès nécessaires :
 Contraintes particulières :
 
+POUR UNE APPLICATION MOBILE
+Plateformes à publier (iPhone, Android ou les deux) :
+Fonctions qui doivent rester utilisables hors connexion :
+Fonctions du téléphone nécessaires (caméra, GPS, notifications) :
+Qui ouvrira et administrera les comptes App Store et Google Play ?
+
 VALIDATION
 Comment vérifier que le projet remplit son rôle ?
 Qui testera et validera les étapes ?

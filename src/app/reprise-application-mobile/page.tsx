@@ -7,7 +7,7 @@ import { SITE_URL } from '@/lib/site'
 
 export const metadata = buildSeoMetadata({
   path: '/reprise-application-mobile',
-  title: 'Reprise d’application mobile existante : audit, correction ou refonte',
+  title: 'Reprise et refonte d’application mobile',
   description: 'Votre application iOS ou Android est bloquée, inachevée ou difficile à maintenir ? Yann examine le code et les accès, puis chiffre une reprise ou une refonte selon ce qui est récupérable.',
 })
 
@@ -27,7 +27,7 @@ export default function RepriseApplicationMobile() {
     <header className="border-b border-[#DCE3E6] bg-[#F4F6F7] py-20 md:py-28">
       <div className="container-site max-w-5xl">
         <p className="eyebrow">Application existante</p>
-        <h1 className="title-hero mt-5 max-w-4xl">Reprendre une application mobile sans repartir de zéro par réflexe.</h1>
+        <h1 className="title-hero mt-5 max-w-4xl">Reprise et refonte d’application mobile</h1>
         <p className="mt-7 max-w-3xl text-xl text-[#59666E]">Votre application est en ligne, en développement ou encore au stade du prototype. Je commence par examiner l’existant pour savoir ce qui peut être conservé, corrigé ou reconstruit.</p>
         <Link href="/contact" className="btn-primary mt-8">Décrire mon application <LinkArrow direction="up-right" /></Link>
       </div>

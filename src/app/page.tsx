@@ -15,17 +15,18 @@ const Budget = dynamic(() => import('@/app/_sections/Budget'))
 const Questions = dynamic(() => import('@/app/_sections/Questions'))
 const Contact = dynamic(() => import('@/app/_sections/Contact'))
 
+const homeDescription =
+  'Yann, développeur freelance à Toulouse. Je crée des applications iOS et Android sur mesure avec React Native, ainsi que des sites web et des outils métier.'
+
 export const metadata: Metadata = {
   title: HOME_TITLE,
-  description:
-    "Yann, développeur web et mobile à Toulouse. Je crée vos applications iOS et Android, sites web et outils métier, du cadrage à la mise en ligne.",
+  description: homeDescription,
   alternates: {
     canonical: SITE_URL,
   },
   openGraph: {
     title: `${HOME_TITLE} | Lodgic`,
-    description:
-      "Yann, développeur web et mobile à Toulouse. Applications iOS et Android, sites web et outils métier.",
+    description: homeDescription,
     url: SITE_URL,
     siteName: 'Lodgic',
     locale: 'fr_FR',
@@ -34,8 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `${HOME_TITLE} | Lodgic`,
-    description:
-      "Yann, développeur web et mobile à Toulouse. Applications iOS et Android, sites web et outils métier.",
+    description: homeDescription,
   },
 }
 

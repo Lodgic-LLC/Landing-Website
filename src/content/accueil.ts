@@ -1,7 +1,13 @@
 /** Textes de l’accueil, indépendants de la mise en page. */
 export const services = [
   { title: 'Sites web', href: '/creation-site-internet-toulouse', description: "Des pages cohérentes pour présenter votre activité, montrer vos réalisations et transformer les visites en demandes. Cela comprend l'optimisation du référencement naturel (SEO), afin d’améliorer la visibilité et le positionnement de votre site sur Google.", mobileSummary: 'Un site qui présente et promeut votre activité, optimisé pour les recherches sur Google.', cta: 'Création et refonte de sites' },
-  { title: 'Applications mobiles iOS et Android', href: '/developpement-application-mobile-toulouse', description: 'Je conçois et développe votre application avec React Native, puis je la publie sur le Google Play Store et l’App Store.', mobileSummary: 'De la conception à la publication sur l’App Store et Google Play, avec un site vitrine pour promouvoir votre application sur Google.', cta: 'Développement mobile à Toulouse' },
+  {
+    title: 'Applications mobiles iOS et Android',
+    href: '/developpement-application-mobile-toulouse',
+    description: 'Je conçois votre application sur mesure avec React Native. On peut se rencontrer à Toulouse pour définir les écrans et les fonctions utiles, comme la prise de rendez-vous ou la saisie hors connexion. Je teste l’application sur iPhone et Android avant de la publier sur les stores.',
+    mobileSummary: 'Cadrage à Toulouse, développement pour iPhone et Android et publication sur les stores. Un site vitrine est inclus pour présenter votre application.',
+    cta: 'Développement d’applications mobiles à Toulouse',
+  },
   { title: 'Outils métier', href: '/logiciel-sur-mesure-toulouse', description: 'Un outil interne pour centraliser les informations, relier les services utiles et réduire les tâches répétitives. Je le construis autour du travail de votre équipe.', mobileSummary: 'Un outil qui centralise vos informations et réduit les tâches répétitives.', cta: 'Logiciels sur mesure' },
 ]
 export const etapes = [

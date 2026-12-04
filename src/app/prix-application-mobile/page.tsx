@@ -74,7 +74,7 @@ export default function PrixApplicationMobile() {
           <p className="eyebrow">La proposition</p>
           <h2 id="prix-proposition" className="title-section mt-4">Ce que vous devez pouvoir vérifier.</h2>
           <p className="mt-6 text-[#59666E]">Avant de développer, je remets un périmètre, un planning et un prix. Vous savez ce qui sera livré et ce qui reste pour une version suivante.</p>
-          <Link href="/preparer-son-projet" className="text-link mt-7">Préparer les informations utiles <LinkArrow direction="right" /></Link>
+          <Link href="/preparer-son-projet#cahier-des-charges-mobile" className="text-link mt-7">Préparer le cahier des charges <LinkArrow direction="right" /></Link>
         </div>
         <ul className="space-y-0 border-t border-[#DCE3E6]">
           {[
@@ -87,6 +87,27 @@ export default function PrixApplicationMobile() {
       </div>
     </section>
 
+    <section className="section-space" aria-labelledby="prix-exemple">
+      <div className="container-site max-w-4xl">
+        <h2 id="prix-exemple" className="title-section">Le périmètre d’un devis d’application mobile, par exemple</h2>
+        <p className="mt-5 text-[#59666E]">Prenons une application de prise de rendez-vous. Avant de chiffrer, voici comment je distinguerais le premier usage des options qui modifient le budget.</p>
+        <dl className="mt-7 space-y-5 border-t border-[#DCE3E6] pt-5">
+          <div>
+            <dt className="font-semibold text-[#17232A]">Parcours à chiffrer</dt>
+            <dd className="mt-2 text-[#59666E]">Le client choisit un créneau, reçoit une confirmation et peut annuler. L’équipe ouvre ou ferme les créneaux depuis son espace de gestion.</dd>
+          </div>
+          <div>
+            <dt className="font-semibold text-[#17232A]">Options à décider</dt>
+            <dd className="mt-2 text-[#59666E]">Rappels par SMS, acompte en ligne et connexion à un agenda existant. Chaque option ajoute des développements, des tests ou des frais de service.</dd>
+          </div>
+          <div>
+            <dt className="font-semibold text-[#17232A]">Critère de livraison</dt>
+            <dd className="mt-2 text-[#59666E]">Deux clients ne peuvent pas réserver le même créneau. Après une annulation, le créneau redevient disponible selon la règle convenue.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
     <section className="section-space" aria-labelledby="prix-suite">
       <div className="container-site grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-20">
         <div>
@@ -96,7 +117,7 @@ export default function PrixApplicationMobile() {
         </div>
         <aside className="border-t border-[#DCE3E6] pt-5 text-base text-[#59666E]">
           <p>Pour approfondir le sujet, l’<Link href="/blog/combien-coute-une-application-en-2026" className="text-link">article sur le coût d’une application <LinkArrow direction="right" /></Link> compare différents types de projets.</p>
-          <p className="mt-5">La page <Link href="/developpement-application-mobile-toulouse" className="text-link">développement mobile à Toulouse <LinkArrow direction="right" /></Link> détaille mon travail du cadrage à la publication.</p>
+          <p className="mt-5">La page <Link href="/developpement-application-mobile-toulouse" className="text-link">création d’applications mobiles à Toulouse <LinkArrow direction="right" /></Link> détaille mon travail du cadrage à la publication.</p>
           <p className="mt-5">Si vous préparez une plateforme de vente ou de services, l’<Link href="/blog/pourquoi-creer-une-application-mobile-pour-sa-marketplace" className="text-link">article sur les applications de marketplace <LinkArrow direction="right" /></Link> aborde les fonctions à chiffrer.</p>
         </aside>
       </div>
