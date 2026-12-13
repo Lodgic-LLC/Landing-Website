@@ -8,12 +8,12 @@ export default function Hero() {
   return <section className="home-hero" aria-labelledby="hero-title">
     <div className="container-site hero-layout">
       <div className="hero-copy">
-        <p className="mb-5 text-base font-semibold text-[#246B66]">Yann · Développeur freelance</p>
+        <p className="mb-5 text-base font-semibold text-[#246B66]">Lodgic · Toulouse</p>
         <h1 id="hero-title" className="title-hero max-w-[18ch]">{HOME_TITLE}</h1>
         <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#59666E] md:text-xl">{accueilPromesse.description}</p>
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-5">
           <Link href="/contact" className="btn-primary">Parlons de votre projet <LinkArrow direction="up-right" /></Link>
-          <Link href="/developpement-application-mobile-toulouse" className="text-link text-base">Créer une application iOS ou Android</Link>
+          <Link href="/developpement-application-mobile-toulouse" className="text-link text-base">Voir la prestation iOS et Android</Link>
         </div>
         <p className="hero-reassurance">{accueilPromesse.reassurance}</p>
       </div>

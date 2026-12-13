@@ -1,4 +1,5 @@
 export const SITE_URL = 'https://www.lodgic-dev.com'
+export const HOME_URL = `${SITE_URL}/`
 export const SITE_NAME = 'Lodgic'
 export const HOME_TITLE = 'Développeur d’applications mobiles à Toulouse'
 
@@ -16,26 +17,8 @@ export const CONTACT_EMAIL = 'contact@lodgic-dev.com'
 export const CONTACT_PHONE = '+33643517157'
 export const CONTACT_PHONE_DISPLAY = '06 43 51 71 57'
 
-// NAP : à compléter avec les vraies valeurs (sinon laisser vide, le schema les omet)
-export const STREET_ADDRESS = '2 impasse Pierre Maurand'
-export const POSTAL_CODE = '31400'
 export const ADDRESS_LOCALITY = 'Toulouse'
 export const ADDRESS_REGION = 'Occitanie'
-export const ADDRESS_COUNTRY = 'FR'
-
-// Coordonnées géographiques (lat/lng) : à compléter pour le local pack
-export const GEO_LATITUDE = ''
-export const GEO_LONGITUDE = ''
-
-// Horaires d'ouverture au format Schema.org OpeningHoursSpecification
-// Exemple : [{ dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '18:00' }]
-export const OPENING_HOURS: Array<{
-  dayOfWeek: string[]
-  opens: string
-  closes: string
-}> = []
-
-export const PRICE_RANGE = '€€'
 
 // Wikidata entity QID (e.g. 'Q12345') : laisser vide tant que l'entité n'existe pas.
 // Après création sur https://www.wikidata.org/wiki/Special:NewItem :
@@ -46,9 +29,7 @@ export const PRICE_RANGE = '€€'
 // Une fois l'entité publiée, mettre le QID ici (sans 'https://...', juste 'Qxxxx').
 export const WIKIDATA_QID = ''
 
-// Fiche Google Business Profile : laisser vide tant que le lien n'est pas fourni :
-// le schéma et le pied de page l'omettent automatiquement.
-export const GOOGLE_BUSINESS_URL = ''
+export const GOOGLE_BUSINESS_URL = 'https://www.google.com/maps?cid=14847157209249803450'
 
 export const SOCIAL_PROFILES = [
   'https://github.com/lodgic-llc',

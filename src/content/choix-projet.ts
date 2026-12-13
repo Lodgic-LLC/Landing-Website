@@ -6,8 +6,9 @@ export const cadeauApplicationMobile = {
 }
 
 export const accueilPromesse = {
-  description: 'Je conçois votre application iPhone et Android avec React Native. Nous définissons ensemble ce que vos utilisateurs doivent pouvoir faire dès la première version. Je développe ces parcours, les teste sur téléphone et vous accompagne jusqu’à la publication sur les stores.',
-  reassurance: 'Un interlocuteur direct. Un périmètre et un prix validés avant le développement.',
+  seoDescription: 'Yann, développeur freelance à Toulouse. Je crée des applications mobiles iOS et Android et des applications web sur mesure. Projet mobile dès 4 000 €.',
+  description: 'Je suis Yann, développeur freelance à Toulouse. Je crée des applications pour iPhone et Android avec React Native, ainsi que des applications web utilisables dans un navigateur. Vous testez une première version avant la mise en ligne.',
+  reassurance: 'Projet à partir de 4 000 €. Premier échange à Toulouse ou en visio.',
 }
 export const besoinsServices = [
   { besoin: 'Présenter votre activité et faciliter le contact', resultat: 'Des pages métier, des réalisations et un parcours vers la demande.', question: 'Votre site existe déjà ? Nous examinons ce qui peut être amélioré avant de décider d’une refonte.' },
