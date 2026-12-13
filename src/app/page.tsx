@@ -5,7 +5,8 @@ import Hero from '@/app/_sections/Accueil'
 import ConseilsSection from '@/components/ConseilsSection'
 import JsonLd from '@/components/JsonLd'
 import ScrollReveal from '@/components/ScrollReveal'
-import { HOME_TITLE, SITE_URL } from '@/lib/site'
+import { accueilPromesse } from '@/content/choix-projet'
+import { HOME_TITLE, HOME_URL, SITE_NAME } from '@/lib/site'
 
 const About = dynamic(() => import('@/app/_sections/APropos'))
 const Services = dynamic(() => import('@/app/_sections/Services'))
@@ -15,27 +16,27 @@ const Budget = dynamic(() => import('@/app/_sections/Budget'))
 const Questions = dynamic(() => import('@/app/_sections/Questions'))
 const Contact = dynamic(() => import('@/app/_sections/Contact'))
 
-const homeDescription =
-  'Yann, développeur freelance à Toulouse. Je crée des applications iOS et Android sur mesure avec React Native, ainsi que des sites web et des outils métier.'
+const seoTitle = `${HOME_TITLE} | ${SITE_NAME}`
+const { seoDescription } = accueilPromesse
 
 export const metadata: Metadata = {
-  title: HOME_TITLE,
-  description: homeDescription,
+  title: { absolute: seoTitle },
+  description: seoDescription,
   alternates: {
-    canonical: SITE_URL,
+    canonical: HOME_URL,
   },
   openGraph: {
-    title: `${HOME_TITLE} | Lodgic`,
-    description: homeDescription,
-    url: SITE_URL,
-    siteName: 'Lodgic',
+    title: seoTitle,
+    description: seoDescription,
+    url: HOME_URL,
+    siteName: SITE_NAME,
     locale: 'fr_FR',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${HOME_TITLE} | Lodgic`,
-    description: homeDescription,
+    title: seoTitle,
+    description: seoDescription,
   },
 }
 
@@ -43,12 +44,13 @@ export default function Home() {
   const homeSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    '@id': `${SITE_URL}/#webpage`,
-    url: SITE_URL,
-    name: `${HOME_TITLE} | Lodgic`,
+    '@id': `${HOME_URL}#webpage`,
+    url: HOME_URL,
+    name: HOME_TITLE,
     description: metadata.description,
-    isPartOf: { '@id': `${SITE_URL}/#website` },
-    about: { '@id': `${SITE_URL}/#organization` },
+    isPartOf: { '@id': `${HOME_URL}#website` },
+    about: { '@id': `${HOME_URL}#organization` },
+    mainEntity: { '@id': `${HOME_URL}#person` },
     inLanguage: 'fr-FR',
   }
 

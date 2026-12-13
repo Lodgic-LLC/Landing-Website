@@ -13,42 +13,26 @@ import ConsentScripts from '@/components/ConsentScripts'
 import ConsentVercelAnalytics from '@/components/ConsentVercelAnalytics'
 import JsonLd from '@/components/JsonLd'
 import {
-  ADDRESS_COUNTRY,
   ADDRESS_LOCALITY,
   ADDRESS_REGION,
   CONTACT_EMAIL,
   CONTACT_PHONE,
   GOOGLE_BUSINESS_URL,
-  GEO_LATITUDE,
-  GEO_LONGITUDE,
   HOME_TITLE,
-  OPENING_HOURS,
   GOOGLE_SITE_VERIFICATION,
   OWNER_NAME,
   OWNER_TITLE,
-  POSTAL_CODE,
-  PRICE_RANGE,
   SITE_DESCRIPTION,
   SITE_NAME,
   SITE_URL,
   SOCIAL_PROFILES,
-  STREET_ADDRESS,
   WIKIDATA_QID,
 } from '@/lib/site'
 
 const bodyFont = localFont({ src: '../fonts/SourceSans3-latin.woff', variable: '--font-source', display: 'swap' })
 const headingFont = localFont({ src: '../fonts/Manrope-latin.woff', variable: '--font-manrope', display: 'swap' })
-const postalAddress: Record<string, string> = {
-  '@type': 'PostalAddress',
-  streetAddress: STREET_ADDRESS,
-  addressLocality: ADDRESS_LOCALITY,
-  addressRegion: ADDRESS_REGION,
-  addressCountry: ADDRESS_COUNTRY,
-}
-if (POSTAL_CODE) postalAddress.postalCode = POSTAL_CODE
-
-const organizationNode: Record<string, unknown> = {
-  '@type': ['Organization', 'ProfessionalService'],
+const organizationNode = {
+  '@type': 'Organization',
   '@id': `${SITE_URL}/#organization`,
   name: SITE_NAME,
   url: SITE_URL,
@@ -57,11 +41,9 @@ const organizationNode: Record<string, unknown> = {
   description: SITE_DESCRIPTION,
   email: CONTACT_EMAIL,
   telephone: CONTACT_PHONE,
-  priceRange: PRICE_RANGE,
-  address: postalAddress,
   areaServed: [
-    { '@type': 'City', name: 'Toulouse' },
-    { '@type': 'AdministrativeArea', name: 'Occitanie' },
+    { '@type': 'City', name: ADDRESS_LOCALITY },
+    { '@type': 'AdministrativeArea', name: ADDRESS_REGION },
     { '@type': 'Country', name: 'France' },
   ],
   employee: { '@id': `${SITE_URL}/#person` },
@@ -80,7 +62,14 @@ const organizationNode: Record<string, unknown> = {
     },
     {
       '@type': 'Offer',
-      itemOffered: { '@type': 'Service', name: "Développement d'application mobile iOS et Android", serviceType: 'Développement application mobile', areaServed: 'Toulouse, Occitanie, France' },
+      itemOffered: {
+        '@type': 'Service',
+        name: 'Création d’applications mobiles iOS et Android',
+        serviceType: 'Développement d’applications mobiles',
+        url: `${SITE_URL}/developpement-application-mobile-toulouse`,
+        provider: { '@id': `${SITE_URL}/#organization` },
+        areaServed: [{ '@type': 'City', name: ADDRESS_LOCALITY }, { '@type': 'Country', name: 'France' }],
+      },
       priceSpecification: { '@type': 'PriceSpecification', minPrice: 4000, priceCurrency: 'EUR' },
       url: `${SITE_URL}/developpement-application-mobile-toulouse`,
     },
@@ -93,23 +82,6 @@ const organizationNode: Record<string, unknown> = {
   ],
 }
 
-if (GEO_LATITUDE && GEO_LONGITUDE) {
-  organizationNode.geo = {
-    '@type': 'GeoCoordinates',
-    latitude: GEO_LATITUDE,
-    longitude: GEO_LONGITUDE,
-  }
-}
-
-if (OPENING_HOURS.length > 0) {
-  organizationNode.openingHoursSpecification = OPENING_HOURS.map((slot) => ({
-    '@type': 'OpeningHoursSpecification',
-    dayOfWeek: slot.dayOfWeek,
-    opens: slot.opens,
-    closes: slot.closes,
-  }))
-}
-
 const personNode = {
   '@type': 'Person',
   '@id': `${SITE_URL}/#person`,
@@ -119,7 +91,6 @@ const personNode = {
   email: CONTACT_EMAIL,
   telephone: CONTACT_PHONE,
   worksFor: { '@id': `${SITE_URL}/#organization` },
-  address: postalAddress,
   knowsAbout: ['Next.js', 'React', 'React Native', 'TypeScript', 'Node.js', 'PostgreSQL'],
 }
 

@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next'
+import { HOME_URL, SITE_URL } from './src/lib/site'
 
 const isDevelopment = process.env.NODE_ENV === 'development'
 
@@ -21,6 +22,7 @@ const nextConfig: NextConfig = {
     return [
       // Anciennes pages encore connues de Google : conserver leur valeur SEO
       // uniquement lorsqu'une page actuelle répond à la même intention.
+      { source: '/index.html', destination: HOME_URL, permanent: true },
       { source: '/agence-web-mobile-toulouse', destination: '/', permanent: true },
       { source: '/auteurs/yann-rouquie', destination: '/#about', permanent: true },
       { source: '/auteurs/equipe-lodgic', destination: '/#about', permanent: true },
@@ -31,7 +33,7 @@ const nextConfig: NextConfig = {
       { source: '/blog/les-etapes-de-developpement-d-une-application-mobile', destination: '/blog/les-etapes-de-developpement-d-une-app', permanent: true },
       { source: '/blog/ou-trouver-un-developpeur-application-mobile', destination: '/blog/ou-trouver-un-developpeur-application-mobile-2026', permanent: true },
       // Conserver un équivalent utile pour l'ancien guide de cadrage.
-      { source: '/blog/cahier-charges-app-mobile', destination: '/preparer-son-projet', permanent: true },
+      { source: '/blog/cahier-charges-app-mobile', destination: `${SITE_URL}/preparer-son-projet#cahier-des-charges-mobile`, permanent: true },
       // Les anciens articles réintégrés répondent à nouveau sur leurs URL d'origine.
       { source: '/rendez-vous', destination: '/contact', permanent: true },
       { source: '/rendez-vous/:path*', destination: '/contact', permanent: true },
@@ -48,7 +50,7 @@ const nextConfig: NextConfig = {
             value: 'lodgic-dev.com',
           },
         ],
-        destination: 'https://www.lodgic-dev.com/:path*',
+        destination: `${SITE_URL}/:path*`,
         permanent: true,
       },
     ]

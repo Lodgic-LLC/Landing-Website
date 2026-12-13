@@ -124,6 +124,17 @@ export default function PageSeo({ page }: { page: PageService }) {
     <JsonLd data={faq(page.faqs)} />
     <ServiceHero hero={page.hero} />
     {decision && <section className="service-decision section-space"><div className="container-site"><div><p className="eyebrow">Avant de choisir</p><h2 className="title-section mt-4">Partir de votre besoin.</h2><p className="mt-5">{decision.besoin}</p><MobileDisclosure label="Comparer les options"><p className="mt-4">{decision.alternative}</p></MobileDisclosure></div><div><h3>La première version à cadrer</h3><p>{decision.premiereVersion}</p><h3>Ce qu’il faut aussi prévoir</h3><p>{decision.aPrevoir}</p><Link href="/preparer-son-projet" className="text-link mt-5">Préparer les informations utiles <LinkArrow /></Link></div></div></section>}
+    {page.useCases && <section className="section-space border-t border-[#DCE3E6]" aria-labelledby="service-use-cases">
+      <div className="container-site">
+        <h2 id="service-use-cases" className="title-section">Exemples de première version</h2>
+        <div className="mt-8 grid gap-8 md:grid-cols-2 md:gap-16">
+          {page.useCases.map(({ title, description }) => <article key={title}>
+            <h3 className="text-2xl">{title}</h3>
+            <p className="mt-3 max-w-xl text-[#59666E]">{description}</p>
+          </article>)}
+        </div>
+      </div>
+    </section>}
     {page.project && <ProjectExample project={page.project} />}
     <ServiceExpertise expertise={page.expertise} />
     <ServiceQuestions faqs={page.faqs} />

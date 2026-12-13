@@ -1,11 +1,11 @@
 import type { MetadataRoute } from 'next'
-import { SITE_URL } from '@/lib/site'
+import { HOME_URL } from '@/lib/site'
 import { PAGES_SERVICE } from '@/content/pages-service'
 import { getAllArticles } from '@/lib/blog'
 
 // Ne pas annoncer une date de modification sans date réelle propre à chaque page.
 const route = (path: string) => ({
-  url: path ? `${SITE_URL}/${path}` : SITE_URL,
+  url: `${HOME_URL}${path}`,
 })
 
 export default function sitemap(): MetadataRoute.Sitemap {

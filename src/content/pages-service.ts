@@ -21,6 +21,7 @@ export interface PageService {
   seoTitle?: string
   description: string
   project?: { name: string; href: string; src: string; text: string }
+  useCases?: { title: string; description: string }[]
   hero: {
     eyebrow: string
     title: string
@@ -178,8 +179,9 @@ export const PAGES_SERVICE: PageService[] = [
   {
     slug: 'developpement-application-mobile-toulouse',
     name: 'Création d’applications mobiles à Toulouse',
+    seoTitle: 'Création d’applications iOS et Android à Toulouse',
     description:
-      'Création d’applications iOS et Android sur mesure à Toulouse. Maquettes, développement React Native, tests sur téléphone et publication sur les stores.',
+      'Création d’applications iOS et Android à Toulouse, dès 4 000 €. Maquettes, développement React Native, tests et publication sur les stores.',
     hero: {
       eyebrow: 'Application mobile',
       title: 'Création d’applications mobiles iOS et Android à Toulouse',
@@ -189,6 +191,16 @@ export const PAGES_SERVICE: PageService[] = [
       gift: true,
       badges: ['iPhone et Android', 'Site vitrine offert', 'À partir de 4 000 €', '2 à 4 mois', 'Google Play Store et App Store', 'Toulouse et à distance'],
     },
+    useCases: [
+      {
+        title: 'Une application pour une équipe sur le terrain',
+        description: 'Le technicien retrouve son intervention, remplit le compte rendu et ajoute des photos. Si le réseau est indisponible sur place, les données restent sur le téléphone jusqu’à la prochaine connexion. Le test porte alors aussi sur la synchronisation et la reprise après interruption.',
+      },
+      {
+        title: 'Une application de réservation pour des clients réguliers',
+        description: 'Le client consulte les créneaux, réserve puis reçoit un rappel. Le premier devis précise d’où viennent les disponibilités, les règles d’annulation et les échanges nécessaires avec votre outil de réservation.',
+      },
+    ],
     expertise: {
       eyebrow: 'Ce que comprend le développement',
       heading: 'Du premier écran à la publication.',

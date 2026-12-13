@@ -8,7 +8,7 @@ const questions = [
   { question: 'Puis-je faire reprendre un site ou une application existante ?', answer: 'Présentez-moi la version actuelle et les difficultés rencontrées. L’état du code, les accès disponibles et les dépendances permettent de déterminer ce qui peut être conservé. Le périmètre de la reprise se définit après cet examen.' },
   { question: 'Qu’est-ce que je récupère à la livraison ?', answer: 'Le code, vos données et la documentation prévus au devis. Les comptes d’hébergement, de domaine et de publication sur les stores sont à votre nom quand le projet en a besoin ; vous en gardez les accès. Je vérifie avec vous les parcours convenus et je vous remets les éléments prévus.' },
   { question: 'Comment se passe le suivi après la mise en ligne ?', answer: 'Je définis avec vous les besoins de maintenance : mises à jour, corrections et surveillance des services concernés. Les nouvelles fonctions sont chiffrées séparément. Le devis ou le contrat de suivi précise les interventions couvertes.' },
-  { question: 'Faut-il être à Toulouse ou connaître la technique ?', answer: 'Je travaille depuis Toulouse et également à distance. Vous apportez votre connaissance du métier ; je vous explique les choix techniques et leurs conséquences sur le budget, les délais et l’usage.' },
+  { question: 'Peut-on se rencontrer à Toulouse pour parler de mon application ?', answer: 'Oui, sur rendez-vous pour faire le point sur le projet. Nous pouvons ensuite poursuivre à distance. Pour préparer le premier échange, indiquez qui utilisera l’application, la tâche qu’elle doit faciliter et ce que vous avez déjà, par exemple des maquettes ou une version existante.' },
 ]
 
 export default function Questions() {
