@@ -131,9 +131,9 @@ export default function Formulaire({
   }
 
   function privacyText() {
-    return <>
+    return <span data-nosnippet="">
       Les champs marqués * sont nécessaires pour répondre à votre demande. Votre message est transmis à Yann (Lodgic) par sa messagerie professionnelle Hostinger. Téléphone et sujet sont facultatifs lorsqu’ils sont proposés. Vos données sont traitées pour étudier votre projet et vous répondre ; elles ne servent pas à vous inscrire à une newsletter. Consultez la <Link href="/politique-confidentialite" className="text-link text-sm">politique de confidentialité</Link> pour connaître la durée de conservation et exercer vos droits.
-    </>
+    </span>
   }
 
   return (
