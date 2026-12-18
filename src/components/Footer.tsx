@@ -92,7 +92,7 @@ export default function Footer() {
               Yann, développeur web et mobile à Toulouse. Sites web, applications mobiles et
               logiciels sur mesure.
             </p>
-            <div className="footer-contact mt-4 text-sm font-body">
+            <div data-nosnippet="" className="footer-contact mt-4 text-sm font-body">
               <Link href="/contact" className="block w-fit font-semibold text-white transition-colors hover:text-[#92C7BE]">Contact et devis</Link>
               <a href={`mailto:${CONTACT_EMAIL}`} className="block text-white/75 transition-colors hover:text-[#92C7BE]">
                 {CONTACT_EMAIL}
